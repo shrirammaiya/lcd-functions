@@ -1,0 +1,14 @@
+../Core/Src/lcd.c:85:9:SPI2_ReadWriteByte	2
+../Core/Src/lcd.c:98:6:LCD_WR_REG	1
+../Core/Src/lcd.c:113:6:LCD_WR_DATA	1
+../Core/Src/lcd.c:129:6:LCD_WriteReg	1
+../Core/Src/lcd.c:142:6:LCD_WriteRAM_Prepare	1
+../Core/Src/lcd.c:154:6:Lcd_WriteData_16Bit	1
+../Core/Src/lcd.c:171:6:LCD_DrawPoint	1
+../Core/Src/lcd.c:184:6:LCD_Clear	3
+../Core/Src/lcd.c:208:6:LCD_GPIOInit	1
+../Core/Src/lcd.c:230:6:LCD_RESET	1
+../Core/Src/lcd.c:245:6:LCD_Init	1
+../Core/Src/lcd.c:350:6:LCD_SetWindows	1
+../Core/Src/lcd.c:375:6:LCD_SetCursor	1
+../Core/Src/lcd.c:390:6:LCD_direction	5

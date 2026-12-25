@@ -1,0 +1,6 @@
+../Core/Src/main.c:74:5:main	1
+../Core/Src/main.c:140:6:SystemClock_Config	3
+../Core/Src/main.c:186:13:MX_FDCAN2_Init	2
+../Core/Src/main.c:229:13:MX_SPI2_Init	2
+../Core/Src/main.c:269:13:MX_GPIO_Init	1
+../Core/Src/main.c:303:6:Error_Handler	1
