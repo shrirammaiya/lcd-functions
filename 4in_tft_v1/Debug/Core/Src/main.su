@@ -1,0 +1,12 @@
+../Core/Src/main.c:69:6:TFT_WriteCommand	16	static
+../Core/Src/main.c:76:6:TFT_WriteData	16	static
+../Core/Src/main.c:83:6:TFT_Reset	8	static
+../Core/Src/main.c:93:6:TFT_Init_Basic	8	static
+../Core/Src/main.c:110:6:TFT_FillScreen	24	static
+../Core/Src/main.c:143:6:Raw_SendCmd	16	static
+../Core/Src/main.c:162:5:main	32	static
+../Core/Src/main.c:315:6:SystemClock_Config	88	static
+../Core/Src/main.c:370:13:MX_SPI2_Init	8	static
+../Core/Src/main.c:406:13:MX_DMA_Init	16	static
+../Core/Src/main.c:424:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:480:6:Error_Handler	4	static,ignoring_inline_asm

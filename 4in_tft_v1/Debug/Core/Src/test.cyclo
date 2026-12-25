@@ -1,0 +1,10 @@
+../Core/Src/test.c:80:6:DrawTestPage	1
+../Core/Src/test.c:101:6:main_test	1
+../Core/Src/test.c:119:6:Test_Color	1
+../Core/Src/test.c:142:6:Test_FillRec	3
+../Core/Src/test.c:172:6:Test_Circle	3
+../Core/Src/test.c:193:6:English_Font_test	1
+../Core/Src/test.c:215:6:Test_Triangle	3
+../Core/Src/test.c:242:6:Chinese_Font_test	1
+../Core/Src/test.c:259:6:Pic_test	1
+../Core/Src/test.c:291:6:Rotate_Test	2
